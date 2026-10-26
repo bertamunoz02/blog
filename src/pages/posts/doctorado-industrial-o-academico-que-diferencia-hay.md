@@ -24,11 +24,11 @@ Estas son las condiciones de la convocatoria estatal de este año [1][2]:
 
 - **Contrato de cuatro años a jornada completa**, que suele ser indefinido.
 - **Sueldo bruto mínimo de 25.400 € al año.** La ayuda cubre hasta 34.400 € anuales de coste de contratación, incluida la Seguridad Social.
-- **5.500 € para estancias**, por ejemplo en otro centro de investigación, y **1.500 € de matrícula** del doctorado.
+- **8.500 € para estancias**, por ejemplo en otro centro de investigación, y **1.500 € de matrícula** del doctorado.
 - Puedes tener cualquier nacionalidad, y no hay límite de antigüedad del grado o del máster.
 - Tienes que estar matriculada o admitida en un doctorado para el curso 2027/2028 cuando se firme el contrato.
 - No puedes haber disfrutado más de 12 meses de otra ayuda predoctoral estatal (FPU, FPI, PFIS y similares) ni tener ya el título de doctora.
-- No puedes haber trabajado antes en esa empresa, ni en otra vinculada a ella, antes del 7 de marzo de 2025. [2]
+- No puedes haber trabajado antes en esa empresa, ni en otra vinculada a ella, antes del 18 de febrero de 2026. [2]
 
 Hay una condición que cambia cómo se busca: **no puedes pedir la ayuda tú sola**. La solicita la empresa, con un proyecto y con una persona de la empresa que lo dirija, y te propone a ti. Por eso primero hay que encontrar una empresa con un proyecto de I+D y ganas de contratar a un doctorando. La convocatoria 2026 está abierta hasta el **26 de octubre de 2026**. [1][2]
 
