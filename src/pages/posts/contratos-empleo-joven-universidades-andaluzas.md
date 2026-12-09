@@ -4,6 +4,9 @@ title: "Contratos Empleo Joven en universidades andaluzas: una puerta de entrada
 description: "Cómo funcionan los contratos Empleo Joven de las universidades públicas andaluzas, quién puede optar a ellos y qué variedad de proyectos ofrecen."
 lede: "Dos años para trabajar en proyectos y servicios de investigación, con una persona tutora y un plan de formación. Así funcionan los contratos Empleo Joven de las universidades públicas andaluzas."
 date: 2026-12-09
+image: "img/empleo-joven-portada.svg"
+imageAlt: "Ilustración de una joven investigadora subiendo una escalera en forma de hélice de ADN hacia un edificio universitario andaluz"
+imageCredit: "Ilustración generada para Con B de Biología."
 tags: ["Empleo científico", "Carrera científica", "Salidas profesionales"]
 ---
 
